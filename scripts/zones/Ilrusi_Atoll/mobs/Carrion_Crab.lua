@@ -7,25 +7,35 @@ local ID = zones[xi.zone.ILRUSI_ATOLL]
 ---@type TMobEntity
 local entity = {}
 
+entity.onMobInitialize = function(mob)
+    mob:setMod(xi.mod.HPP, -10)
+end
+
+entity.onMobSpawn = function(mob)
+    xi.assault.adjustMobLevel(mob)
+end
+
+-- A kill counts toward the objective when the body despawns.
 entity.onMobDespawn = function(mob)
     local instance = mob:getInstance()
-    if not instance then
+    if
+        not instance or
+        instance:failed()
+    then
         return
     end
 
-    local crabMob  = GetMobByID(ID.mob[43].UNDEAD_CRAB, instance)
-    local randVal  = math.randomInt(1, 5)
-
+    -- The carrion picked at instance creation brings out its family's Undead where it fell.
+    local undead = GetMobByID(ID.mob.UNDEAD_CRAB, instance)
     if
-        randVal == 1 and
-        crabMob and
-        crabMob:getLocalVar('CrabSpawned') == 0
+        undead and
+        mob:getID() == instance:getLocalVar('undeadTriggerId')
     then
-        SpawnMob(ID.mob[43].UNDEAD_CRAB, instance)
-        crabMob:setLocalVar('CrabSpawned', 1)
-    else
-        instance:setProgress(instance:getProgress() + 1)
+        undead:setSpawn(mob:getXPos(), mob:getYPos(), mob:getZPos(), mob:getRotPos())
+        SpawnMob(ID.mob.UNDEAD_CRAB, instance)
     end
+
+    instance:setProgress(instance:getProgress() + 1)
 end
 
 return entity

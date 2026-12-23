@@ -45,34 +45,12 @@ zones[xi.zone.ILRUSI_ATOLL] =
         CURSED_CHEST    = GetFirstID('Cursed_Chest'),
         PERCIPIENT_FISH = GetFirstID('Percipient_Fish'),
 
-        -- TODO: Convert and destroy tabled pattern.
-        [43] =
-        {
-            CARRION_CRAB1   = 17002521,
-            CARRION_LEECH1  = 17002522,
-            CARRION_CRAB2   = 17002523,
-            CARRION_CRAB3   = 17002524,
-            CARRION_LEECH2  = 17002525,
-            CARRION_CRAB4   = 17002526,
-            CARRION_CRAB5   = 17002527,
-            CARRION_CRAB6   = 17002528,
-            CARRION_SLIME1  = 17002529,
-            CARRION_SLIME2  = 17002530,
-            CARRION_SLIME3  = 17002531,
-            CARRION_CRAB7   = 17002532,
-            CARRION_LEECH3  = 17002533,
-            CARRION_LEECH4  = 17002534,
-            CARRION_LEECH5  = 17002535,
-            CARRION_LEECH6  = 17002536,
-            CARRION_LEECH7  = 17002537,
-            CARRION_LEECH8  = 17002538,
-            CARRION_TOAD1   = 17002539,
-            CARRION_TOAD2   = 17002540,
-            UNDEAD_CRAB     = 17002541,
-            UNDEAD_LEECH    = 17002542,
-            UNDEAD_SLIME    = 17002543,
-            UNDEAD_TOAD     = 17002544,
-        },
+        -- Extermination.
+        CARRION_CRAB    = GetFirstID('Carrion_Crab'),
+        UNDEAD_CRAB     = GetFirstID('Undead_Crab'),
+        UNDEAD_LEECH    = GetFirstID('Undead_Leech'),
+        UNDEAD_SLIME    = GetFirstID('Undead_Slime'),
+        UNDEAD_TOAD     = GetFirstID('Undead_Toad'),
     },
 
     npc =

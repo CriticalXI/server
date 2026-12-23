@@ -54,30 +54,30 @@ INSERT INTO `mob_spawn_points` VALUES (17002519,0,'Fallen_Imperial_Wizard','Fall
 INSERT INTO `mob_spawn_points` VALUES (17002520,0,'Fallen_Imperial_Trooper','Fallen Imperial Trooper',6,77,78,23.439,-4.264,-206.303,43,NULL,NULL);
 
 -- extermination
-INSERT INTO `mob_spawn_points` VALUES (17002521,0,'Carrion_Crab','Carrion Crab',7,77,78,224.089,-8.515,139.960,223,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002522,0,'Carrion_Leech','Carrion Leech',8,77,78,182.643,-5.278,172.527,83,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002523,0,'Carrion_Crab','Carrion Crab',7,77,78,98.355,-6.449,109.213,38,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002524,0,'Carrion_Crab','Carrion Crab',7,77,78,97.908,-6.864,125.906,124,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002525,0,'Carrion_Leech','Carrion Leech',8,77,78,100.357,-6.039,121.498,117,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002526,0,'Carrion_Crab','Carrion Crab',7,77,78,179.587,-3.634,95.977,100,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002527,0,'Carrion_Crab','Carrion Crab',7,77,78,187.293,-3.333,105.398,166,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002528,0,'Carrion_Crab','Carrion Crab',7,77,78,190.496,-2.543,99.269,50,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002529,0,'Carrion_Slime','Carrion Slime',9,77,78,131.229,-7.275,-17.059,17,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002530,0,'Carrion_Slime','Carrion Slime',9,77,78,131.466,-7.279,-21.870,96,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002531,0,'Carrion_Slime','Carrion Slime',9,77,78,128.436,-7.419,-22.921,87,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002532,0,'Carrion_Crab','Carrion Crab',7,77,78,312.346,-5.207,259.552,31,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002533,0,'Carrion_Leech','Carrion Leech',8,77,78,339.955,-8.721,263.975,238,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002534,0,'Carrion_Leech','Carrion Leech',8,77,78,333.305,-9.289,264.963,129,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002535,0,'Carrion_Leech','Carrion Leech',8,77,78,349.627,-2.358,210.196,230,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002536,0,'Carrion_Leech','Carrion Leech',8,77,78,353.084,-5.625,203.472,15,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002537,0,'Carrion_Leech','Carrion Leech',8,77,78,470.493,-7.645,3747.511,237,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002538,0,'Carrion_Leech','Carrion Leech',8,77,78,497.515,-4.852,326.347,83,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002539,0,'Carrion_Toad','Carrion Toad',10,77,78,491.285,-5.183,303.975,54,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002540,0,'Carrion_Toad','Carrion Toad',10,77,78,492.665,-5.847,303.296,90,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002541,0,'Undead_Crab','Undead Crab',11,79,80,189.410,-3.663,102.417,145,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002542,0,'Undead_Leech','Undead Leech',12,79,80,323.574,-6.361,261.256,0,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002543,0,'Undead_Slime','Undead Slime',13,79,80,111.220,-10.232,-26.560,188,NULL,NULL);
-INSERT INTO `mob_spawn_points` VALUES (17002544,0,'Undead_Toad','Undead Toad',14,79,80,491.285,-5.183,303.974,90,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002521,0,'Carrion_Crab','Carrion Crab',7,74,77,224.089,-8.515,139.960,223,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002522,0,'Carrion_Leech','Carrion Leech',8,74,77,182.643,-5.278,172.527,83,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002523,0,'Carrion_Crab','Carrion Crab',7,74,77,98.355,-6.449,109.213,38,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002524,0,'Carrion_Crab','Carrion Crab',7,74,77,97.908,-6.864,125.906,124,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002525,0,'Carrion_Leech','Carrion Leech',8,74,77,100.357,-6.039,121.498,117,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002526,0,'Carrion_Crab','Carrion Crab',7,74,77,179.587,-3.634,95.977,100,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002527,0,'Carrion_Crab','Carrion Crab',7,74,77,187.293,-3.333,105.398,166,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002528,0,'Carrion_Crab','Carrion Crab',7,74,77,190.496,-2.543,99.269,50,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002529,0,'Carrion_Slime','Carrion Slime',9,75,77,131.229,-7.275,-17.059,17,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002530,0,'Carrion_Slime','Carrion Slime',9,75,77,131.466,-7.279,-21.870,96,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002531,0,'Carrion_Slime','Carrion Slime',9,75,77,128.436,-7.419,-22.921,87,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002532,0,'Carrion_Crab','Carrion Crab',7,74,77,312.346,-5.207,259.552,31,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002533,0,'Carrion_Leech','Carrion Leech',8,74,77,339.955,-8.721,263.975,238,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002534,0,'Carrion_Leech','Carrion Leech',8,74,77,333.305,-9.289,264.963,129,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002535,0,'Carrion_Leech','Carrion Leech',8,74,77,349.627,-2.358,210.196,230,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002536,0,'Carrion_Leech','Carrion Leech',8,74,77,353.084,-5.625,203.472,15,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002537,0,'Carrion_Leech','Carrion Leech',8,74,77,470.493,-7.645,347.511,237,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002538,0,'Carrion_Leech','Carrion Leech',8,74,77,497.515,-4.852,326.347,83,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002539,0,'Carrion_Toad','Carrion Toad',10,76,77,491.285,-5.183,303.975,54,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002540,0,'Carrion_Toad','Carrion Toad',10,76,77,492.665,-5.847,303.296,90,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002541,0,'Undead_Crab','Undead Crab',11,78,78,189.410,-3.663,102.417,145,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002542,0,'Undead_Leech','Undead Leech',12,78,78,323.574,-6.361,261.256,0,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002543,0,'Undead_Slime','Undead Slime',13,78,78,111.220,-10.232,-26.560,188,NULL,NULL);
+INSERT INTO `mob_spawn_points` VALUES (17002544,0,'Undead_Toad','Undead Toad',14,78,78,491.285,-5.183,303.974,90,NULL,NULL);
 
 -- demolition duty
 INSERT INTO `mob_spawn_points` VALUES (17002545,0,'Demolition_Automaton','Demolition Automaton',38,0,0,0.000,0.000,0.000,0,NULL,NULL);

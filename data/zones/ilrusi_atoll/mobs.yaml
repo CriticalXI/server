@@ -68,11 +68,10 @@ templates:
     attributes:
       combat:
         skill: sword
-        delay: 270
       render:
         look:
           type:  standard
-          model: 321
+          model: 320
         entity_flags: 131
         model_size:     1
         hitbox:        30
@@ -762,7 +761,6 @@ templates:
     attributes:
       combat:
         skill: axe
-        delay: 270
       resists:
         dmg_physical:
           slashing:  1250
@@ -771,7 +769,8 @@ templates:
       render:
         look:
           type:  standard
-          model: 321
+          model: 320
+        entity_flags: 133
       behaviors:
         aggressive: true
         links:      true
@@ -878,99 +877,99 @@ spawns:
   17002521:
     template: Carrion_Crab
     at:       [224.089, -8.515, 139.960, 223]
-    level:    [77, 78]
+    level:    [74, 77]
   17002522:
     template: Carrion_Leech
     at:       [182.643, -5.278, 172.527, 83]
-    level:    [77, 78]
+    level:    [74, 77]
   17002523:
     template: Carrion_Crab
     at:       [98.355, -6.449, 109.213, 38]
-    level:    [77, 78]
+    level:    [74, 77]
   17002524:
     template: Carrion_Crab
     at:       [97.908, -6.864, 125.906, 124]
-    level:    [77, 78]
+    level:    [74, 77]
   17002525:
     template: Carrion_Leech
     at:       [100.357, -6.039, 121.498, 117]
-    level:    [77, 78]
+    level:    [74, 77]
   17002526:
     template: Carrion_Crab
     at:       [179.587, -3.634, 95.977, 100]
-    level:    [77, 78]
+    level:    [74, 77]
   17002527:
     template: Carrion_Crab
     at:       [187.293, -3.333, 105.398, 166]
-    level:    [77, 78]
+    level:    [74, 77]
   17002528:
     template: Carrion_Crab
     at:       [190.496, -2.543, 99.269, 50]
-    level:    [77, 78]
+    level:    [74, 77]
   17002529:
     template: Carrion_Slime
     at:       [131.229, -7.275, -17.059, 17]
-    level:    [77, 78]
+    level:    [75, 77]
   17002530:
     template: Carrion_Slime
     at:       [131.466, -7.279, -21.870, 96]
-    level:    [77, 78]
+    level:    [75, 77]
   17002531:
     template: Carrion_Slime
     at:       [128.436, -7.419, -22.921, 87]
-    level:    [77, 78]
+    level:    [75, 77]
   17002532:
     template: Carrion_Crab
     at:       [312.346, -5.207, 259.552, 31]
-    level:    [77, 78]
+    level:    [74, 77]
   17002533:
     template: Carrion_Leech
     at:       [339.955, -8.721, 263.975, 238]
-    level:    [77, 78]
+    level:    [74, 77]
   17002534:
     template: Carrion_Leech
     at:       [333.305, -9.289, 264.963, 129]
-    level:    [77, 78]
+    level:    [74, 77]
   17002535:
     template: Carrion_Leech
     at:       [349.627, -2.358, 210.196, 230]
-    level:    [77, 78]
+    level:    [74, 77]
   17002536:
     template: Carrion_Leech
     at:       [353.084, -5.625, 203.472, 15]
-    level:    [77, 78]
+    level:    [74, 77]
   17002537:
     template: Carrion_Leech
-    at:       [470.493, -7.645, 3747.511, 237]
-    level:    [77, 78]
+    at:       [470.493, -7.645, 347.511, 237]
+    level:    [74, 77]
   17002538:
     template: Carrion_Leech
     at:       [497.515, -4.852, 326.347, 83]
-    level:    [77, 78]
+    level:    [74, 77]
   17002539:
     template: Carrion_Toad
     at:       [491.285, -5.183, 303.975, 54]
-    level:    [77, 78]
+    level:    [76, 77]
   17002540:
     template: Carrion_Toad
     at:       [492.665, -5.847, 303.296, 90]
-    level:    [77, 78]
+    level:    [76, 77]
   17002541:
     template: Undead_Crab
     at:       [189.410, -3.663, 102.417, 145]
-    level:    [79, 80]
+    level:    [78, 78]
   17002542:
     template: Undead_Leech
     at:       [323.574, -6.361, 261.256]
-    level:    [79, 80]
+    level:    [78, 78]
   17002543:
     template: Undead_Slime
     at:       [111.220, -10.232, -26.560, 188]
-    level:    [79, 80]
+    level:    [78, 78]
   17002544:
     template: Undead_Toad
     at:       [491.285, -5.183, 303.974, 90]
-    level:    [79, 80]
+    level:    [78, 78]
   17002545:
     template: Demolition_Automaton
   17002551:
