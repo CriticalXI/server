@@ -515,7 +515,7 @@ auto LoadFromCharStorageSQL(CCharEntity* PChar) -> void
         PChar->getStorage(xi::Container::Inventory)->AddBuff(rset->get<uint8>("inventory"));
         PChar->getStorage(xi::Container::MogSafe)->AddBuff(rset->get<uint8>("safe"));
         PChar->getStorage(xi::Container::MogSafe2)->AddBuff(rset->get<uint8>("safe"));
-        PChar->getStorage(xi::Container::TempItems)->AddBuff(50);
+        PChar->getStorage(xi::Container::TempItems)->AddBuff(52);
         PChar->getStorage(xi::Container::MogLocker)->AddBuff(rset->get<uint8>("locker"));
         PChar->getStorage(xi::Container::MogSatchel)->AddBuff(rset->get<uint8>("satchel"));
         PChar->getStorage(xi::Container::MogSack)->AddBuff(rset->get<uint8>("sack"));

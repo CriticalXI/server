@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5206
 -- Piece of Galka Mochi
--- Enchantment: 60Min, Costume - Galka Child
+-- Enchantment: 30Min, Costume - Galka Child
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 178, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 178, duration = 1800, origin = user })
 end
 
 return itemObject

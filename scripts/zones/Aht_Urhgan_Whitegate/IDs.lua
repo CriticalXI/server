@@ -87,6 +87,12 @@ zones[xi.zone.AHT_URHGAN_WHITEGATE] =
         AUTOMATON_SOULSOOTHER_UNLOCK  = 9660,  -- You obtain the Soulsoother C-1000 head!
         AUTOMATON_SPIRITREAVER_UNLOCK = 9661,  -- You obtain the Spiritreaver M-400 head!
         AUTOMATON_ATTACHMENT_UNLOCK   = 9677,  -- You can now equip your automaton with <item>.
+        HOSTEL_ATTENDANTS_SELECTED    = 9715,  -- Your attendants have been selected.
+        HOSTEL_PAY_FEE                = 9729,  -- You pay the reservation fee of <number> gil!
+        HOSTEL_EXIT_ONLY              = 9742,  -- Kokba Hostel. Exit only.
+        HOSTEL_PURCHASE               = 9751,  -- You purchase % (temporary item) for <number> gil!
+        HOSTEL_SLOT_ENDING            = 9761,  -- Your reserved time slot is almost over.
+        HOSTEL_SLOT_ENDED             = 9762,  -- Your reserved time slot has ended.
         MOG_LOCKER_ACCESS_ALL_AREAS   = 9803,  -- Your Mog Locker is now available in the nations of San d'Oria, Bastok, Windurst, and Jeuno. Accordingly, your lease is now valid until // :: (Earth time).
         MOG_LOCKER_ACCESS_AL_ZAHBI    = 9810,  -- Your Mog Locker is now only available in Al Zahbi. Accordingly, your lease is now valid until // :: (Earth time).
         SANCTION                      = 9830,  -- You have received the Empire's Sanction.
@@ -107,7 +113,9 @@ zones[xi.zone.AHT_URHGAN_WHITEGATE] =
     },
     npc =
     {
-        SANRAKU = GetFirstID('Sanraku'),
+        ATTENDANT_OFFSET = GetFirstID('Attendant'),
+        HOSTEL_ENTRANCE  = GetFirstID('Door_Kokba_Hostel'),
+        SANRAKU          = GetFirstID('Sanraku'),
     },
 }
 

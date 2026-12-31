@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5204
 -- Piece of Elvaan Mochi
--- Enchantment: 60Min, Costume - Elvaan Child (male)
+-- Enchantment: 30Min, Costume - Elvaan Child (male)
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 154, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 154, duration = 1800, origin = user })
 end
 
 return itemObject

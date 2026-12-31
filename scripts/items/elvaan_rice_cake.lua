@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5295
 -- Elvaan Rice Cake
--- Enchantment: 60Min, Costume - Elvaan Child (female)
+-- Enchantment: 30Min, Costume - Elvaan Child (female)
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 158, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 158, duration = 1800, origin = user })
 end
 
 return itemObject

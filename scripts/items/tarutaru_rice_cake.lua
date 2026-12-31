@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5296
 -- Tarutaru Rice Cake
--- Enchantment: 60Min, Costume - Tarutaru child (female)
+-- Enchantment: 30Min, Costume - Tarutaru child (female)
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 823, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 170, duration = 1800, origin = user })
 end
 
 return itemObject

@@ -25,8 +25,11 @@ zoneObject.onInitialize = function(zone)
     zone:registerCuboidTriggerArea(11,  22,  1.0, -100, 24.5,  3.0,  -98) -- The Prankster
     zone:registerCuboidTriggerArea(12,  25, -7.0, -127,   30, -5.0, -123) -- The Prankster
     zone:registerCuboidTriggerArea(13,  30, -7.0,  -51,   39, -5.0,  -40) -- Waking the Colossus/Divine Interference
+    zone:registerCuboidTriggerArea(14, 160, -10.0, -105, 200, -4.0,  -55) -- Kokba Hostel
     zone:registerCuboidTriggerArea(569, -32.9, -3.2, -162.2, -10.4, 3.5, -144.0) -- Mhaura boat boarding area
     zone:registerCuboidTriggerArea(570,  10.4, -3.2,  144.0,  32.9, 3.5,  162.2) -- Nashmau boat boarding area
+
+    xi.kokbaHostel.onInitialize(zone)
 end
 
 zoneObject.onZoneIn = function(player, prevZone)
@@ -63,6 +66,15 @@ end
 
 zoneObject.afterZoneIn = function(player)
     player:entityVisualPacket('1pb1')
+    xi.kokbaHostel.afterZoneIn(player)
+end
+
+zoneObject.onZoneOut = function(player)
+    xi.kokbaHostel.onZoneOut(player)
+end
+
+zoneObject.onZoneTick = function(zone)
+    xi.kokbaHostel.onZoneTick(zone)
 end
 
 zoneObject.onTriggerAreaEnter = function(player, triggerArea)
@@ -119,6 +131,9 @@ end
 
 zoneObject.onEventUpdate = function(player, csid, option, npc)
     -- This exist when boats leave among others. TODO: Add them. Things work better when they are added.
+    if csid == xi.kokbaHostel.event.TIME_UP then
+        xi.kokbaHostel.onTimeUpEventUpdate(player)
+    end
 end
 
 zoneObject.onEventFinish = function(player, csid, option, npc)

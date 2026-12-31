@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5203
 -- Piece of Hume Mochi
--- Enchantment: 60Min, Costume - Hume child (male)
+-- Enchantment: 30Min, Costume - Hume child (male)
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 114, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 114, duration = 1800, origin = user })
 end
 
 return itemObject

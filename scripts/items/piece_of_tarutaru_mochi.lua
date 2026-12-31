@@ -1,7 +1,7 @@
 -----------------------------------
 -- ID: 5205
 -- Piece of Tarutaru Mochi
--- Enchantment: 60Min, Costume - Tarutaru child (male)
+-- Enchantment: 30Min, Costume - Tarutaru child (male)
 -----------------------------------
 ---@type TItem
 local itemObject = {}
@@ -15,7 +15,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target, user)
-    target:addStatusEffect(xi.effect.COSTUME, { power = 822, duration = 3600, origin = user })
+    target:addStatusEffect(xi.effect.COSTUME, { power = 166, duration = 1800, origin = user })
 end
 
 return itemObject
